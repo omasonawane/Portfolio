@@ -1,166 +1,760 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Om Ashok Sonawane | Web Developer</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <!-- SEO Meta -->
-  <meta name="description" content="Om Ashok Sonawane - Web Developer based in Shirpur. Skilled in HTML, CSS, Bootstrap, PHP, and MySQL.">
-  <meta name="author" content="Om Ashok Sonawane">
+<title>Om Ashok Sonawane | Web Developer</title>
+<meta name="description" content="Om Ashok Sonawane - MCA Graduate and Web Developer skilled in HTML, CSS, Bootstrap, PHP and MySQL.">
+<meta name="author" content="Om Ashok Sonawane">
+<meta name="theme-color" content="#080d1b">
 
-  <!-- Bootstrap -->
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
-  <style>
-    body {
-      scroll-behavior: smooth;
-    }
+<style>
+:root {
+  --bg: #080d1b;
+  --card: #111b30;
+  --blue: #4385ff;
+  --cyan: #00d4ff;
+  --text: #f4f7ff;
+  --muted: #a0aec4;
+  --border: rgba(255,255,255,.09);
+}
 
-    .navbar {
-      background-color: #111 !important;
-    }
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
 
-    .hero {
-      height: 100vh;
-      display: flex;
-      align-items: center;
-      background: linear-gradient(to right, #0d6efd, #212529);
-      color: white;
-      text-align: center;
-    }
+body {
+  font-family: 'Inter', sans-serif;
+  background: var(--bg);
+  color: var(--text);
+}
 
-    .section-title {
-      font-weight: 700;
-      margin-bottom: 40px;
-    }
+a { text-decoration: none; }
 
-    .card {
-      transition: 0.3s;
-      border: none;
-    }
+.navbar {
+  background: rgba(8,13,27,.95);
+  backdrop-filter: blur(15px);
+  border-bottom: 1px solid var(--border);
+  padding: 16px 0;
+}
 
-    .card:hover {
-      transform: translateY(-8px);
-    }
+.navbar-brand {
+  color: white !important;
+  font-size: 22px;
+  font-weight: 800;
+}
 
-    footer {
-      background: #111;
-      color: white;
-      padding: 20px 0;
-    }
-  </style>
+.navbar-brand span { color: var(--cyan); }
+
+.nav-link {
+  color: #c4cee0 !important;
+  margin-left: 15px;
+  font-size: 14px;
+  transition: .3s;
+}
+
+.nav-link:hover { color: var(--cyan) !important; }
+
+.navbar-toggler { border-color: var(--border); }
+.navbar-toggler-icon { filter: invert(1); }
+
+.hero {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  padding: 120px 0 70px;
+  background:
+    radial-gradient(circle at 80% 40%, rgba(0,120,255,.17), transparent 40%),
+    radial-gradient(circle at 10% 80%, rgba(0,212,255,.08), transparent 40%);
+}
+
+.hero-badge {
+  display: inline-block;
+  padding: 9px 17px;
+  background: rgba(67,133,255,.12);
+  border: 1px solid rgba(67,133,255,.35);
+  border-radius: 50px;
+  color: #8cb8ff;
+  font-size: 13px;
+  margin-bottom: 25px;
+}
+
+.hero h1 {
+  font-size: clamp(38px,6vw,68px);
+  font-weight: 800;
+  line-height: 1.15;
+  letter-spacing: -2px;
+}
+
+.gradient-text {
+  background: linear-gradient(90deg,var(--blue),var(--cyan));
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+}
+
+.hero-description {
+  max-width: 590px;
+  color: var(--muted);
+  line-height: 1.9;
+  margin: 25px 0;
+  font-size: 16px;
+}
+
+.btn-main {
+  display: inline-block;
+  background: linear-gradient(90deg,#3479f6,#087ee8);
+  color: white;
+  padding: 14px 25px;
+  border-radius: 9px;
+  font-weight: 600;
+  transition: .3s;
+}
+
+.btn-main:hover {
+  color: white;
+  transform: translateY(-3px);
+  box-shadow: 0 8px 25px #3479f655;
+}
+
+.btn-outline-custom {
+  display: inline-block;
+  color: white;
+  border: 1px solid #53647e;
+  padding: 13px 25px;
+  border-radius: 9px;
+  transition: .3s;
+}
+
+.btn-outline-custom:hover {
+  background: white;
+  color: var(--bg);
+}
+
+.hero-visual {
+  width: 300px;
+  height: 300px;
+  margin: auto;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg,var(--blue),var(--cyan));
+  box-shadow: 0 0 90px #008cff33;
+}
+
+.hero-initials {
+  width: 280px;
+  height: 280px;
+  border-radius: 50%;
+  background: var(--card);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 85px;
+  font-weight: 800;
+}
+
+.social-links {
+  display: flex;
+  gap: 22px;
+  margin-top: 32px;
+}
+
+.social-links a {
+  color: var(--muted);
+  font-size: 24px;
+  transition: .3s;
+}
+
+.social-links a:hover {
+  color: var(--cyan);
+  transform: translateY(-4px);
+}
+
+section {
+  padding: 90px 0;
+  scroll-margin-top: 75px;
+}
+
+.section-subtitle {
+  color: var(--cyan);
+  font-size: 13px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  margin-bottom: 12px;
+}
+
+.section-title {
+  font-size: clamp(30px,4vw,42px);
+  font-weight: 800;
+  margin-bottom: 15px;
+}
+
+.section-description {
+  color: var(--muted);
+  max-width: 650px;
+  line-height: 1.8;
+  margin-bottom: 45px;
+}
+
+.custom-card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 30px;
+  height: 100%;
+  transition: .3s;
+}
+
+.custom-card:hover {
+  transform: translateY(-7px);
+  border-color: #4385ff88;
+  box-shadow: 0 15px 35px #0003;
+}
+
+.about-text {
+  color: var(--muted);
+  line-height: 2;
+}
+
+.info-item {
+  padding: 13px 0;
+  border-bottom: 1px solid var(--border);
+  color: var(--muted);
+}
+
+.info-item strong { color: white; }
+
+.skill-icon {
+  font-size: 36px;
+  color: var(--cyan);
+  margin-bottom: 20px;
+}
+
+.skill-card h5 {
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+.skill-card p {
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.project-banner {
+  background: linear-gradient(135deg,#153d79,#10233e);
+  min-height: 160px;
+  border-radius: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 25px;
+}
+
+.project-banner i {
+  font-size: 65px;
+  color: #8dcaff;
+}
+
+.project-card h4 { font-weight: 700; }
+
+.project-card p {
+  color: var(--muted);
+  line-height: 1.8;
+}
+
+.tech-tag {
+  display: inline-block;
+  padding: 7px 11px;
+  background: #4385ff1f;
+  color: #8cb8ff;
+  border-radius: 5px;
+  font-size: 12px;
+  margin: 4px 3px;
+}
+
+.timeline {
+  border-left: 2px solid var(--blue);
+  padding-left: 25px;
+  position: relative;
+}
+
+.timeline:before {
+  content: "";
+  position: absolute;
+  left: -7px;
+  top: 5px;
+  width: 12px;
+  height: 12px;
+  background: var(--cyan);
+  border-radius: 50%;
+}
+
+.timeline p { color: var(--muted); line-height: 1.8; }
+
+.contact-card { text-align: center; }
+
+.contact-icon {
+  font-size: 32px;
+  color: var(--cyan);
+  margin-bottom: 15px;
+}
+
+.contact-card p {
+  color: var(--muted);
+  overflow-wrap: anywhere;
+}
+
+.contact-card a { color: white; }
+.contact-card a:hover { color: var(--cyan); }
+
+footer {
+  background: #050914;
+  border-top: 1px solid var(--border);
+  padding: 25px 0;
+  color: var(--muted);
+  text-align: center;
+  font-size: 13px;
+}
+
+.back-top {
+  position: fixed;
+  bottom: 25px;
+  right: 25px;
+  width: 45px;
+  height: 45px;
+  border-radius: 10px;
+  background: var(--blue);
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 999;
+}
+
+@media(max-width:991px) {
+  .navbar-collapse { padding: 15px 0; }
+  .nav-link { margin: 5px 0; }
+  .hero-visual {
+    margin-top: 50px;
+    width: 250px;
+    height: 250px;
+  }
+  .hero-initials {
+    width: 232px;
+    height: 232px;
+    font-size: 65px;
+  }
+}
+
+@media(max-width:576px) {
+  section { padding: 70px 0; }
+  .hero h1 { letter-spacing: -1px; }
+  .hero-description { font-size: 15px; }
+  .custom-card { padding: 23px; }
+}
+
+@media(prefers-reduced-motion:reduce) {
+  *,*::before,*::after {
+    scroll-behavior: auto !important;
+    transition-duration: .01ms !important;
+  }
+}
+</style>
 </head>
 
 <body>
 
-<!-- Navbar -->
+<!-- NAVBAR -->
 <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
-  <div class="container">
-    <a class="navbar-brand fw-bold" href="#">Om Ashok Sonawane</a>
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
-      <span class="navbar-toggler-icon"></span>
-    </button>
-    <div class="collapse navbar-collapse" id="navbarNav">
-      <ul class="navbar-nav ms-auto">
-        <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
-        <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
-        <li class="nav-item"><a class="nav-link" href="#experience">Experience</a></li>
-        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
-      </ul>
-    </div>
-  </div>
+<div class="container">
+
+<a class="navbar-brand" href="#home">OM<span>.</span></a>
+
+<button class="navbar-toggler" type="button"
+data-bs-toggle="collapse" data-bs-target="#navbarNav"
+aria-controls="navbarNav" aria-expanded="false"
+aria-label="Toggle navigation">
+<span class="navbar-toggler-icon"></span>
+</button>
+
+<div class="collapse navbar-collapse" id="navbarNav">
+<ul class="navbar-nav ms-auto">
+<li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+<li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+<li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+<li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+<li class="nav-item"><a class="nav-link" href="#experience">Experience</a></li>
+<li class="nav-item"><a class="nav-link" href="#education">Education</a></li>
+<li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+</ul>
+</div>
+</div>
 </nav>
 
-<!-- Hero Section -->
-<section class="hero">
-  <div class="container">
-    <h1 class="display-4 fw-bold">Hi, I'm Om Ashok Sonawane</h1>
-    <p class="lead">Web Developer</p>
-    <p>I build responsive and database-driven web applications.</p>
-    <a href="#experience" class="btn btn-light btn-lg mt-3 me-2">View Experience</a>
-    <a href="https://github.com/omaSonawane" target="_blank" class="btn btn-outline-light btn-lg mt-3">GitHub Profile</a>
-  </div>
+<!-- HERO -->
+<section class="hero" id="home">
+<div class="container">
+<div class="row align-items-center">
+
+<div class="col-lg-7">
+
+<span class="hero-badge">
+<i class="bi bi-code-slash"></i> Welcome to my portfolio
+</span>
+
+<h1>
+Hi, I'm <br>
+<span class="gradient-text">Om Ashok Sonawane</span>
+</h1>
+
+<h3 class="mt-3 fw-semibold">Web Developer</h3>
+
+<p class="hero-description">
+I build responsive and database-driven web applications.
+I enjoy transforming ideas into practical digital solutions
+using modern web technologies.
+</p>
+
+<div class="d-flex flex-wrap gap-3">
+<a href="#projects" class="btn-main">
+Explore My Work <i class="bi bi-arrow-right"></i>
+</a>
+<a href="#contact" class="btn-outline-custom">Contact Me</a>
+</div>
+
+<div class="social-links">
+<a href="https://github.com/omaSonawane" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+<i class="bi bi-github"></i>
+</a>
+<a href="https://www.linkedin.com/in/om-sonawane-21b743253" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+<i class="bi bi-linkedin"></i>
+</a>
+<a href="mailto:osonawane979@gmail.com" aria-label="Email">
+<i class="bi bi-envelope"></i>
+</a>
+</div>
+
+</div>
+
+<div class="col-lg-5 text-center">
+<div class="hero-visual">
+<div class="hero-initials">OS</div>
+</div>
+</div>
+
+</div>
+</div>
 </section>
 
-<!-- About -->
-<section id="about" class="py-5">
-  <div class="container text-center">
-    <h2 class="section-title">About Me</h2>
-    <p>
-      I am a passionate fresher Web Developer based in Shirpur, Maharashtra, India.
-      I have strong fundamentals in HTML, CSS, and Bootstrap, along with backend development using PHP and MySQL.
-      I developed a role-based School Management System and continuously improve my technical skills by building practical web applications.
-    </p>
-  </div>
+<!-- ABOUT -->
+<section id="about">
+<div class="container">
+
+<div class="text-center">
+<div class="section-subtitle">Introduction</div>
+<h2 class="section-title">About Me</h2>
+<p class="section-description mx-auto">
+A little introduction about my background and development journey.
+</p>
+</div>
+
+<div class="row g-4 align-items-center">
+
+<div class="col-lg-7">
+<div class="custom-card">
+<h4 class="fw-bold mb-3">Who Am I?</h4>
+<p class="about-text">
+I am a Web Developer from Shirpur, Maharashtra, India,
+with an MCA background and a strong interest in web development.
+
+I have practical experience building web applications
+using HTML, CSS, Bootstrap, PHP and MySQL.
+
+I developed a role-based School Management System
+for internal organizational use and enjoy solving
+real-world problems through technology.
+
+I am continuously improving my development skills
+and looking for opportunities to contribute to real-world projects.
+</p>
+</div>
+</div>
+
+<div class="col-lg-5">
+<div class="custom-card">
+<h4 class="fw-bold mb-3">Personal Information</h4>
+<div class="info-item"><strong>Name:</strong> Om Ashok Sonawane</div>
+<div class="info-item"><strong>Profession:</strong> Web Developer</div>
+<div class="info-item"><strong>Education:</strong> MCA</div>
+<div class="info-item"><strong>Location:</strong> Shirpur, Maharashtra</div>
+<div class="info-item"><strong>Status:</strong> Open to Opportunities</div>
+</div>
+</div>
+
+</div>
+</div>
 </section>
 
-<!-- Skills -->
-<section id="skills" class="py-5 bg-light">
-  <div class="container text-center">
-    <h2 class="section-title">Skills</h2>
-    <div class="row">
-      <div class="col-md-4">
-        <h5>Frontend</h5>
-        <p>HTML, CSS, Bootstrap</p>
-      </div>
-      <div class="col-md-4">
-        <h5>Backend</h5>
-        <p>PHP</p>
-      </div>
-      <div class="col-md-4">
-        <h5>Database</h5>
-        <p>MySQL</p>
-      </div>
-    </div>
-  </div>
+<!-- SKILLS -->
+<section id="skills" style="background:#0c1425;">
+<div class="container">
+
+<div class="text-center">
+<div class="section-subtitle">My Expertise</div>
+<h2 class="section-title">Technical Skills</h2>
+<p class="section-description mx-auto">
+Technologies and tools I use to build web applications.
+</p>
+</div>
+
+<div class="row g-4">
+
+<div class="col-md-4">
+<div class="custom-card skill-card">
+<i class="bi bi-window-desktop skill-icon"></i>
+<h5>Frontend Development</h5>
+<p>HTML5, CSS3, Bootstrap 5</p>
+</div>
+</div>
+
+<div class="col-md-4">
+<div class="custom-card skill-card">
+<i class="bi bi-code-square skill-icon"></i>
+<h5>Backend Development</h5>
+<p>PHP</p>
+</div>
+</div>
+
+<div class="col-md-4">
+<div class="custom-card skill-card">
+<i class="bi bi-database skill-icon"></i>
+<h5>Database Management</h5>
+<p>MySQL, Database Design, SQL</p>
+</div>
+</div>
+
+</div>
+</div>
 </section>
 
-<!-- Practical Experience -->
-<section id="experience" class="py-5">
-  <div class="container">
-    <h2 class="section-title text-center">Practical Experience</h2>
+<!-- PROJECTS -->
+<section id="projects">
+<div class="container">
 
-    <div class="card p-4 shadow">
-      <h4>School Management System</h4>
-      <p>
-        Developed and maintained a web-based School Management System for internal organizational use.
-        The system manages student records, authentication processes, and administrative operations efficiently.
-      </p>
+<div class="text-center">
+<div class="section-subtitle">My Work</div>
+<h2 class="section-title">Featured Projects</h2>
+<p class="section-description mx-auto">
+Practical projects demonstrating my development skills.
+</p>
+</div>
 
-      <h6 class="mt-3">Key Responsibilities & Features:</h6>
-      <ul>
-        <li>Designed responsive UI using HTML, CSS, and Bootstrap</li>
-        <li>Implemented backend functionality using PHP</li>
-        <li>Integrated MySQL database for structured data handling</li>
-        <li>Built secure login system with role-based access control</li>
-        <li>Configured and tested application on local server environment</li>
-      </ul>
+<div class="row g-4">
+<div class="col-lg-8 mx-auto">
+<div class="custom-card project-card">
 
-      <p><strong>Technologies Used:</strong> HTML, CSS, Bootstrap, PHP, MySQL</p>
-    </div>
+<div class="project-banner">
+<i class="bi bi-mortarboard"></i>
+</div>
 
-  </div>
+<span class="tech-tag">Featured Project</span>
+
+<h4 class="mt-3">School Management System</h4>
+
+<p>
+Developed a web-based School Management System for internal
+organizational use. The application helps manage student
+information, authentication and administrative operations
+through a centralized database-driven platform.
+</p>
+
+<h6 class="fw-bold mt-4">Key Features</h6>
+
+<ul class="about-text">
+<li>Responsive user interface</li>
+<li>Role-based login and access control</li>
+<li>Student record management</li>
+<li>PHP backend implementation</li>
+<li>MySQL database integration</li>
+<li>Local server configuration and testing</li>
+</ul>
+
+<div class="mt-3">
+<span class="tech-tag">HTML</span>
+<span class="tech-tag">CSS</span>
+<span class="tech-tag">Bootstrap</span>
+<span class="tech-tag">PHP</span>
+<span class="tech-tag">MySQL</span>
+</div>
+
+</div>
+</div>
+</div>
+</div>
 </section>
 
-<!-- Contact -->
-<section id="contact" class="py-5 bg-light">
-  <div class="container text-center">
-    <h2 class="section-title">Contact</h2>
-    <p><strong>Location:</strong> Shirpur, Maharashtra, India</p>
-    <p><strong>Email:</strong> osonawane979@gmail.com</p>
-    <p><strong>GitHub:</strong> <a href="https://github.com/omaSonawane" target="_blank">github.com/omaSonawane</a></p>
-    <p><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/om-sonawane-21b743253" target="_blank">linkedin.com/in/om-sonawane-21b743253</a></p>
-  </div>
+<!-- EXPERIENCE -->
+<section id="experience" style="background:#0c1425;">
+<div class="container">
+
+<div class="text-center">
+<div class="section-subtitle">My Journey</div>
+<h2 class="section-title">Practical Experience</h2>
+<p class="section-description mx-auto">
+My hands-on development experience.
+</p>
+</div>
+
+<div class="row">
+<div class="col-lg-8 mx-auto">
+<div class="custom-card">
+<div class="timeline">
+
+<span class="tech-tag">Project Development</span>
+<h4 class="mt-3">School Management System</h4>
+<p>Web Application Development</p>
+
+<p>
+Worked on frontend development, PHP backend functionality,
+MySQL database integration, authentication and application testing.
+</p>
+
+</div>
+</div>
+</div>
+</div>
+
+</div>
 </section>
 
-<!-- Footer -->
-<footer class="text-center">
-  <div class="container">
-    <p>© 2026 Om Ashok Sonawane. All Rights Reserved.</p>
-  </div>
+<!-- EDUCATION -->
+<section id="education">
+<div class="container">
+
+<div class="text-center">
+<div class="section-subtitle">Academic Background</div>
+<h2 class="section-title">Education</h2>
+<p class="section-description mx-auto">
+My academic qualifications.
+</p>
+</div>
+
+<div class="row g-4">
+
+<div class="col-md-6">
+<div class="custom-card">
+<i class="bi bi-mortarboard skill-icon"></i>
+<h4>MCA</h4>
+<p class="about-text">Master of Computer Applications</p>
+<p class="about-text">RCPIMRD, Shirpur</p>
+<span class="tech-tag">2023 – 2026</span>
+</div>
+</div>
+
+<div class="col-md-6">
+<div class="custom-card">
+<i class="bi bi-book skill-icon"></i>
+<h4>BCA</h4>
+<p class="about-text">Bachelor of Computer Applications</p>
+<p class="about-text">Academic qualification</p>
+</div>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+<div class="container">
+
+<div class="text-center">
+<div class="section-subtitle">Get In Touch</div>
+<h2 class="section-title">Let's Connect</h2>
+<p class="section-description mx-auto">
+Looking for a Web Developer? Feel free to contact me
+for job opportunities, collaborations or development projects.
+</p>
+</div>
+
+<div class="row g-4">
+
+<div class="col-md-4">
+<div class="custom-card contact-card">
+<i class="bi bi-envelope contact-icon"></i>
+<h5>Email</h5>
+<p><a href="mailto:osonawane979@gmail.com">osonawane979@gmail.com</a></p>
+</div>
+</div>
+
+<div class="col-md-4">
+<div class="custom-card contact-card">
+<i class="bi bi-geo-alt contact-icon"></i>
+<h5>Location</h5>
+<p>Shirpur, Maharashtra, India</p>
+</div>
+</div>
+
+<div class="col-md-4">
+<div class="custom-card contact-card">
+<i class="bi bi-linkedin contact-icon"></i>
+<h5>LinkedIn</h5>
+<p><a href="https://www.linkedin.com/in/om-sonawane-21b743253" target="_blank" rel="noopener noreferrer">Visit Profile</a></p>
+</div>
+</div>
+
+</div>
+
+<div class="text-center mt-5">
+<a href="mailto:osonawane979@gmail.com" class="btn-main">
+<i class="bi bi-send"></i> Send Me an Email
+</a>
+</div>
+
+</div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+<div class="container">
+<p class="mb-1">© <span id="year"></span> Om Ashok Sonawane. All Rights Reserved.</p>
+<p class="mb-0">Designed & Developed with <i class="bi bi-heart-fill text-danger"></i></p>
+</div>
 </footer>
 
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<a href="#home" class="back-top" aria-label="Back to top">
+<i class="bi bi-arrow-up"></i>
+</a>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+<script>
+document.getElementById("year").textContent = new Date().getFullYear();
+
+// Close mobile menu after clicking a navigation link
+document.querySelectorAll(".navbar-nav .nav-link").forEach(link => {
+  link.addEventListener("click", () => {
+    const menu = document.getElementById("navbarNav");
+    const bsCollapse = bootstrap.Collapse.getInstance(menu);
+
+    if (bsCollapse) {
+      bsCollapse.hide();
+    }
+  });
+});
+</script>
+
 </body>
-        </html>
+  </html>
+  
